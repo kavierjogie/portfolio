@@ -29,6 +29,12 @@ export const metadata: Metadata = {
     description:
       'Software Developer Candidate at CAPACITI, specialising in full-stack web development, AI integration, and modern software engineering.',
     type: 'website',
+    images: ['/digital-portfolio-cover.jpg'],
+  },
+
+  twitter: {
+    card: 'summary_large_image',
+    images: ['/digital-portfolio-cover.jpg'],
   },
 };
 
