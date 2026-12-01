@@ -27,6 +27,7 @@ export default function Footer() {
               { label: 'skills', href: '#skills' },
               { label: 'projects', href: '#projects' },
               { label: 'Timeline', href: '#timeline' },
+              { label: 'certifications', href: '#certifications' },
               { label: 'contact', href: '#contact' },
             ].map(({ label, href }) => (
               <a

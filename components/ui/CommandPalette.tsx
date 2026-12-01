@@ -61,7 +61,7 @@ export default function CommandPalette() {
     { icon: Mail, title: 'Send Email', subtitle: 'kavier.jogie@gmail.com', category: 'Actions', action: () => window.open(`mailto:${PERSONAL.email}`) },
     
     // Social
-    { icon: Github, title: 'Visit GitHub', subtitle: 'kavierjogie007', category: 'Social', action: () => window.open(PERSONAL.github, '_blank') },
+    { icon: Github, title: 'Visit GitHub', subtitle: 'kavierjogie', category: 'Social', action: () => window.open(PERSONAL.github, '_blank') },
     { icon: Linkedin, title: 'Visit LinkedIn', subtitle: 'Professional Profile', category: 'Social', action: () => window.open(PERSONAL.linkedin, '_blank') },
     
     // Fun

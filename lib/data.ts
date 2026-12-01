@@ -113,7 +113,7 @@ export const PROJECTS = [
     category: 'Web App',
     platform: 'Web',
     accent: '#7C3AED',
-    github: 'https://github.com/kavierjogie007/intelligent-aid-desk',
+    github: 'https://github.com/kavierjogie/intelligent-aid-desk',
     demo: 'https://kavier-jogie-ai-productivity-assistant.lovable.app',
     featured: true,
     image: '/projects/ai-productivity-assistant.png',
