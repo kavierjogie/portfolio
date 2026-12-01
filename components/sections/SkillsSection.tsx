@@ -13,17 +13,12 @@ const grouped = SKILLS.reduce<Record<string, typeof SKILLS>>((acc, skill) => {
   return acc;
 }, {});
 
-function SkillBar({ name, icon, delay }: { name: string; icon: string; delay: number }) {
+function SkillChip({ name, icon }: { name: string; icon: string }) {
   return (
-    <motion.div
-      variants={fadeUp}
-      className="flex items-center justify-between py-2 px-3 rounded-lg bg-bg-elevated/40 hover:bg-bg-elevated transition"
-    >
-      <div className="flex items-center gap-2">
-        <span role="img" aria-label={name}>{icon}</span>
-        <span className="text-sm font-medium text-text-primary">{name}</span>
-      </div>
-    </motion.div>
+    <span className="inline-flex items-center gap-2 py-1.5 px-3 rounded-lg bg-bg-elevated/40 hover:bg-bg-elevated border border-border-subtle transition">
+      <span aria-hidden="true">{icon}</span>
+      <span className="text-sm font-medium text-text-primary">{name}</span>
+    </span>
   );
 }
 
@@ -50,9 +45,9 @@ export default function SkillsSection() {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true }}
-        className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+        className="grid md:grid-cols-2 gap-6"
       >
-        {Object.entries(grouped).map(([category, skills], catIdx) => (
+        {Object.entries(grouped).map(([category, skills]) => (
           <motion.div
             key={category}
             variants={fadeUp}
@@ -60,13 +55,9 @@ export default function SkillsSection() {
             className="glass-card rounded-2xl p-4 sm:p-6 border border-border-subtle transition-all duration-300"
           >
             <CategoryBadge label={category} />
-            <div className="space-y-5">
-              {skills.map((skill, i) => (
-                <SkillBar
-                  key={skill.name}
-                  {...skill}
-                  delay={catIdx * 0.1 + i * 0.08}
-                />
+            <div className="flex flex-wrap gap-2">
+              {skills.map((skill) => (
+                <SkillChip key={skill.name} {...skill} />
               ))}
             </div>
           </motion.div>
