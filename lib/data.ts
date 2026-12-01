@@ -24,7 +24,7 @@ export const SKILLS = [
   { name: 'Java', category: 'Languages & Frameworks', icon: '☕' },
   { name: 'Tailwind CSS', category: 'Languages & Frameworks', icon: '🎨' },
   { name: 'Android SDK', category: 'Languages & Frameworks', icon: '📱' },
-  { name: 'C#', category: 'Languages & Frameworks', icon: '#' },
+  { name: 'C#', category: 'Languages & Frameworks', icon: '🟣' },
   { name: 'REST APIs', category: 'Backend & Databases', icon: '🔌' },
   { name: 'PostgreSQL', category: 'Backend & Databases', icon: '🐘' },
   { name: 'Authentication & Role-Based Access', category: 'Backend & Databases', icon: '🔐' },
