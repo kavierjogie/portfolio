@@ -4,7 +4,7 @@ import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/sections/HeroSection';
 import AboutSection from '@/components/sections/AboutSection';
 import SkillsSection from '@/components/sections/SkillsSection';
-import DevTerminal from '@/components/sections/DevTerminal';
+import SnapshotSection from '@/components/sections/SnapshotSection';
 import ProjectsSection from '@/components/sections/ProjectsSection';
 import TimelineSection from '@/components/sections/TimelineSection';
 import CertificationsSection from '@/components/sections/CertificationsSection';
@@ -31,7 +31,7 @@ export default function Home() {
       <HeroSection />
       <AboutSection />
       <SkillsSection />
-      <DevTerminal />
+      <SnapshotSection />
       <ProjectsSection />
       <TimelineSection />
       <CertificationsSection />

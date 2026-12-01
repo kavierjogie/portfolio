@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
   { label: 'Timeline', href: '#timeline' },
+  { label: 'Certifications', href: '#certifications' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -44,7 +45,7 @@ export default function Navbar() {
             </a>
 
             {/* Desktop nav */}
-            <nav className="hidden md:flex items-center gap-8">
+            <nav className="hidden md:flex items-center gap-5 lg:gap-8">
               {NAV_LINKS.map((link) => (
                 <a
                   key={link.href}

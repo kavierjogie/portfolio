@@ -203,52 +203,6 @@ export const PROJECTS = [
   },
 ];
 
-export const EXPERIENCE = [
-  {
-    title: 'Student Assistant (Lab Security)',
-    company: 'Nelson Mandela University',
-    period: 'Jul 2025 — Oct 2025',
-    type: 'Part-time · On-site',
-    description:
-      'Responsible for securing and locking university labs weekly to ensure facility safety and compliance with university policies.',
-    skills: ['Responsibility', 'Attention to Detail', 'Security Procedures', 'Reliability'],
-    icon: '🔐',
-  },
-
-  {
-    title: 'Student Assistant (Tech Lead)',
-    company: 'Nelson Mandela University',
-    period: 'Apr 2025 — Oct 2025',
-    type: 'Part-time · On-site',
-    description:
-      'Served as a Tech Lead for third-year students, assisting in the planning, design, and development phases of their Computer Science projects.',
-    skills: ['Leadership', 'Software Design', 'Project Planning', 'Mentoring', 'Team Collaboration'],
-    icon: '🧠',
-  },
-
-  {
-    title: 'Student Assistant (Programming & Assessment)',
-    company: 'Nelson Mandela University',
-    period: 'Feb 2025 — Jun 2025',
-    type: 'Part-time · On-site',
-    description:
-      'Assisted second-year students with programming practicals, monitored and prevented academic dishonesty, graded assignments, and provided constructive feedback to support student improvement.',
-    skills: ['Java', 'C#', 'Visual Studio', 'Assessment', 'Academic Integrity', 'Mentoring'],
-    icon: '💻',
-  },
-
-  {
-    title: 'Student Assistant (Programming Support)',
-    company: 'Nelson Mandela University',
-    period: 'Feb 2024 — Jun 2024',
-    type: 'Part-time · On-site',
-    description:
-      'Assisted second-year students with programming practical sessions, helping them understand core programming concepts and complete assignments.',
-    skills: ['Programming Fundamentals', 'Debugging', 'Mentoring', 'Communication'],
-    icon: '🧑‍🏫',
-  },
-];
-
 export interface TimelineExperience {
   title: string;
   organization?: string;

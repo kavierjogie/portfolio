@@ -53,6 +53,7 @@ export default function CommandPalette() {
     { icon: Hash, title: 'Go to Skills', subtitle: 'What technologies I use', category: 'Navigation', action: () => scrollToSection('skills') },
     { icon: Hash, title: 'Go to Projects', subtitle: 'Explore things I\'ve built', category: 'Navigation', action: () => scrollToSection('projects') },
     { icon: Hash, title: 'Go to Timeline', subtitle: 'My academic & career growth', category: 'Navigation', action: () => scrollToSection('timeline') },
+    { icon: Hash, title: 'Go to Certifications', subtitle: 'Verified courses and credentials', category: 'Navigation', action: () => scrollToSection('certifications') },
     { icon: Hash, title: 'Go to Contact', subtitle: 'Get in touch with me', category: 'Navigation', action: () => scrollToSection('contact') },
     
     // Actions
