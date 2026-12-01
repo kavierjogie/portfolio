@@ -32,7 +32,6 @@ export const SKILLS = [
   { name: 'Row Level Security', category: 'Backend & Databases', icon: '🛡️' },
   { name: 'LLM Integration (Groq)', category: 'AI & LLM Development', icon: '✦' },
   { name: 'Prompt Engineering', category: 'AI & LLM Development', icon: '💬' },
-  { name: 'Vercel AI SDK', category: 'AI & LLM Development', icon: '▲' },
   { name: 'Git & GitHub', category: 'Cloud & Tools', icon: '🔀' },
   { name: 'Vercel (Serverless & Cron)', category: 'Cloud & Tools', icon: '☁️' },
 ];
