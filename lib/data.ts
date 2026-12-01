@@ -47,6 +47,25 @@ export const PROJECTS = [
 
 
   {
+    id: 9,
+    title: 'CAPACITI Online Register & WFH',
+    description:
+      'A role-based attendance and work-from-home web app for CAPACITI candidates and Tech Champions. Candidates clock in with a location fix, track breaks against a daily schedule, and request WFH days, while Tech Champions review attendance, approve requests, correct shifts, and export reports. Includes a no-signup demo mode.',
+    tags: ['React 19', 'Vite', 'Supabase', 'PostgreSQL', 'React Router', 'Leaflet', 'Tailwind CSS', 'Vitest'],
+    category: 'Full-Stack / Web App',
+    platform: 'Web',
+    accent: '#6D28D9',
+    github: 'https://github.com/kavierjogie/TechGeeks_Capaciti',
+    demo: 'https://tech-geeks-capaciti.vercel.app',
+    image: '/projects/capaciti-register.png',
+    details: {
+      overview: 'Replaces manual attendance tracking with separate candidate and Tech Champion experiences. Candidates check in and out (office or WFH), take tea and lunch breaks against a 09:00–16:00 schedule, submit WFH requests and daily progress updates, and export their history as CSV. Tech Champions get a dashboard of their assigned candidates, a per-day shift monitor with flags for late arrivals, early departures and long breaks, a weekly review, WFH approvals (a comment is required to reject), audited shift corrections, and in-app notifications.',
+      architecture: 'A React 19 single-page app built with Vite, React Router, and Tailwind CSS, deployed on Vercel. Supabase provides authentication and a PostgreSQL database where Row Level Security and RPC functions (check_in, check_out, start_break, end_break, correct_shift) enforce the rules, using the database clock for every timestamp. Check-in captures a one-time browser geolocation fix, reverse-geocoded through OpenStreetMap Nominatim and shown on a Leaflet map. Demo mode swaps in a local client that mirrors the supabase-js query builder, RPCs, and RLS over seeded localStorage data, and Vitest runs the migrations and RLS policies against PGlite.',
+      challenges: 'Enforcing shift rules (one shift per day, one open break at a time, no clock-out during a break) in the database rather than the client so they cannot be bypassed. Keeping every correction traceable with a required reason, before-and-after values, and an audit log. Building a demo mode that reuses the same pages and API modules as the live app while guaranteeing demo actions never reach the real database.',
+    }
+  },
+
+  {
     id: 7,
     title: 'Smart Pantry',
     description:
