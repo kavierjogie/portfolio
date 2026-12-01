@@ -219,7 +219,7 @@ export default function TimelineSection() {
       <SectionHeading
         label="// 04. career timeline"
         title="My Journey & Growth"
-        subtitle="A concise view of my experience, education, and credentials. Select any entry to explore the details."
+        subtitle="A concise view of my experience and education. Select any entry to explore the details."
       />
 
       <div className="grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-10 lg:gap-16">
