@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import SectionHeading from '@/components/ui/SectionHeading';
 import SectionWrapper from '@/components/ui/SectionWrapper';
-import { CERTIFICATIONS, EDUCATION, TIMELINE } from '@/lib/data';
+import { EDUCATION, TIMELINE } from '@/lib/data';
 import { cn } from '@/lib/utils';
 
 type TimelineItemData = {
@@ -60,30 +60,7 @@ function buildTimelineData() {
     subjectsLabel: entry.institution.includes('University') ? 'Modules' : 'Subjects',
     icon: 'education',
   }));
-  const excludedTimelineCertifications = new Set([
-    'Artificial Intelligence Bootcamp (AI)',
-    'Google AI Essentials',
-    'Working with the OpenAI API',
-    'Introduction to Power BI',
-    'Introduction to GitHub Concepts',
-    'AI for Project Managers',
-    'AI for Software Engineering',
-    'AI for Business Analysts',
-    'AI Skills Fest 2026',
-  ]);
-
-  const certifications: TimelineItemData[] = CERTIFICATIONS.filter(
-    (certification) => !excludedTimelineCertifications.has(certification.name),
-  ).map((certification) => ({
-    id: certification.name,
-    title: certification.name,
-    organization: `${certification.issuer} · ${certification.platform}`,
-    date: 'Credential',
-    link: certification.verification,
-    icon: 'certification',
-  }));
-
-  return { work, education: [...education, ...certifications] };
+  return { work, education };
 }
 
 function TimelineItem({ item, defaultExpanded = false }: { item: TimelineItemData; defaultExpanded?: boolean }) {

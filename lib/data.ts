@@ -359,6 +359,7 @@ export interface Certification {
   platform: string; // issuing platform, for display purposes
   verification: string; // URL to the credential
   earned?: string;
+  category: 'AI & Machine Learning' | 'Software & Data' | 'Professional & Business';
 }
 
 export const CERTIFICATIONS: Certification[] = [
@@ -368,6 +369,7 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'Coursera',
     verification: 'https://coursera.org/share/6266a7f5815d73948868de0ac24f1add',
     earned: '2026',
+    category: 'Software & Data',
   },
   {
     name: 'Professional Development',
@@ -375,6 +377,7 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'Coursera',
     verification: 'https://coursera.org/share/983ca3e9e6d055b02be3f22eed86697c',
     earned: '2026',
+    category: 'Professional & Business',
   },
   {
     name: 'Artificial Intelligence Bootcamp (AI)',
@@ -382,6 +385,7 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'Coursera',
     verification: 'https://www.coursera.org/account/accomplishments/badge/R_8od5V_StW_KHeVf2rVoA',
     earned: '2026',
+    category: 'AI & Machine Learning',
   },
   {
     name: 'Google AI Essentials',
@@ -389,6 +393,7 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'Coursera',
     verification: 'https://www.coursera.org/account/accomplishments/specialization/certificate/0EQOTSLVFCHC',
     earned: '2026',
+    category: 'AI & Machine Learning',
   },
   {
     name: 'Working with the OpenAI API',
@@ -396,6 +401,7 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'DataCamp',
     verification: 'https://www.datacamp.com/completed/statement-of-accomplishment/course/b1f1345dce8e32e465860be47c5b7b9ca87bc58e?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa',
     earned: '2026',
+    category: 'AI & Machine Learning',
   },
   {
     name: 'Introduction to Power BI',
@@ -403,6 +409,7 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'DataCamp',
     verification: 'https://www.datacamp.com/completed/statement-of-accomplishment/course/6ae18b0c348e498630c71d5d77786801f203ec5e?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa',
     earned: '2026',
+    category: 'Software & Data',
   },
   {
     name: 'Introduction to GitHub Concepts',
@@ -410,6 +417,7 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'DataCamp',
     verification: 'https://www.datacamp.com/completed/statement-of-accomplishment/course/108fb4971ddea5f61fabe29aaf20dcf394d51664?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa',
     earned: '2026',
+    category: 'Software & Data',
   },
   {
     name: 'AI for Project Managers',
@@ -417,6 +425,7 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'Techademy',
     verification: 'https://www.techademyonline.com/credentials/8a7fd9ae-3e70-4f18-84dc-5c570048c440',
     earned: '2026',
+    category: 'Professional & Business',
   },
   {
     name: 'AI for Software Engineering',
@@ -424,6 +433,7 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'DataCamp',
     verification: 'https://www.datacamp.com/completed/statement-of-accomplishment/track/c679960d2766b06d9a827b31862bc2b2419b752b?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa',
     earned: '2026',
+    category: 'AI & Machine Learning',
   },
   {
     name: 'AI for Business Analysts',
@@ -431,6 +441,7 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'Techademy',
     verification: 'https://www.techademyonline.com/credentials/60e81de9-fd8f-41cf-a84a-0d07a1556884',
     earned: '2026',
+    category: 'Professional & Business',
   },
   {
     name: 'AI Skills Fest 2026',
@@ -438,5 +449,6 @@ export const CERTIFICATIONS: Certification[] = [
     platform: 'Credly',
     verification: 'https://www.credly.com/badges/0beeefac-e0a9-4b25-a5cd-75a4492719f0/linked_in_profile',
     earned: '2026',
+    category: 'AI & Machine Learning',
   },
 ];
