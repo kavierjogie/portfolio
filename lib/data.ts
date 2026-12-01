@@ -409,6 +409,20 @@ export interface Certification {
 
 export const CERTIFICATIONS: Certification[] = [
   {
+    name: 'Software Development',
+    issuer: 'Coursera',
+    platform: 'Coursera',
+    verification: 'https://coursera.org/share/6266a7f5815d73948868de0ac24f1add',
+    earned: '2026',
+  },
+  {
+    name: 'Professional Development',
+    issuer: 'Coursera',
+    platform: 'Coursera',
+    verification: 'https://coursera.org/share/983ca3e9e6d055b02be3f22eed86697c',
+    earned: '2026',
+  },
+  {
     name: 'Artificial Intelligence Bootcamp (AI)',
     issuer: 'Coursera',
     platform: 'Coursera',
