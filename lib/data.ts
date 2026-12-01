@@ -15,25 +15,26 @@ export const PERSONAL = {
 };
 
 export const SKILLS = [
+  // Order matters: recruiters scan left-to-right, and SnapshotSection shows the first 6.
   { name: 'TypeScript', category: 'Languages & Frameworks', icon: 'TS' },
-  { name: 'JavaScript', category: 'Languages & Frameworks', icon: 'JS' },
-  { name: 'Java', category: 'Languages & Frameworks', icon: '☕' },
-  { name: 'SQL', category: 'Languages & Frameworks', icon: '🗄️' },
-  { name: 'C#', category: 'Languages & Frameworks', icon: '#' },
   { name: 'React', category: 'Languages & Frameworks', icon: '⚛' },
   { name: 'Next.js', category: 'Languages & Frameworks', icon: '▲' },
+  { name: 'JavaScript', category: 'Languages & Frameworks', icon: 'JS' },
+  { name: 'SQL', category: 'Languages & Frameworks', icon: '🗄️' },
+  { name: 'Java', category: 'Languages & Frameworks', icon: '☕' },
   { name: 'Tailwind CSS', category: 'Languages & Frameworks', icon: '🎨' },
   { name: 'Android SDK', category: 'Languages & Frameworks', icon: '📱' },
+  { name: 'C#', category: 'Languages & Frameworks', icon: '#' },
   { name: 'REST APIs', category: 'Backend & Databases', icon: '🔌' },
   { name: 'PostgreSQL', category: 'Backend & Databases', icon: '🐘' },
-  { name: 'Supabase', category: 'Backend & Databases', icon: '⚡' },
   { name: 'Authentication & Role-Based Access', category: 'Backend & Databases', icon: '🔐' },
+  { name: 'Supabase', category: 'Backend & Databases', icon: '⚡' },
   { name: 'Row Level Security', category: 'Backend & Databases', icon: '🛡️' },
   { name: 'LLM Integration (Groq)', category: 'AI & LLM Development', icon: '✦' },
   { name: 'Prompt Engineering', category: 'AI & LLM Development', icon: '💬' },
   { name: 'Vercel AI SDK', category: 'AI & LLM Development', icon: '▲' },
-  { name: 'Vercel (Serverless & Cron)', category: 'Cloud & Tools', icon: '☁️' },
   { name: 'Git & GitHub', category: 'Cloud & Tools', icon: '🔀' },
+  { name: 'Vercel (Serverless & Cron)', category: 'Cloud & Tools', icon: '☁️' },
 ];
 
 export const SECONDARY_SKILLS = [
