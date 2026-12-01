@@ -57,11 +57,32 @@ export const PROJECTS = [
     accent: '#6D28D9',
     github: 'https://github.com/kavierjogie/TechGeeks_Capaciti',
     demo: 'https://tech-geeks-capaciti.vercel.app',
+    featured: true,
     image: '/projects/capaciti-register.png',
     details: {
       overview: 'Replaces manual attendance tracking with separate candidate and Tech Champion experiences. Candidates check in and out (office or WFH), take tea and lunch breaks against a 09:00–16:00 schedule, submit WFH requests and daily progress updates, and export their history as CSV. Tech Champions get a dashboard of their assigned candidates, a per-day shift monitor with flags for late arrivals, early departures and long breaks, a weekly review, WFH approvals (a comment is required to reject), audited shift corrections, and in-app notifications.',
       architecture: 'A React 19 single-page app built with Vite, React Router, and Tailwind CSS, deployed on Vercel. Supabase provides authentication and a PostgreSQL database where Row Level Security and RPC functions (check_in, check_out, start_break, end_break, correct_shift) enforce the rules, using the database clock for every timestamp. Check-in captures a one-time browser geolocation fix, reverse-geocoded through OpenStreetMap Nominatim and shown on a Leaflet map. Demo mode swaps in a local client that mirrors the supabase-js query builder, RPCs, and RLS over seeded localStorage data, and Vitest runs the migrations and RLS policies against PGlite.',
       challenges: 'Enforcing shift rules (one shift per day, one open break at a time, no clock-out during a break) in the database rather than the client so they cannot be bypassed. Keeping every correction traceable with a required reason, before-and-after values, and an audit log. Building a demo mode that reuses the same pages and API modules as the live app while guaranteeing demo actions never reach the real database.',
+    }
+  },
+
+  {
+    id: 5,
+    title: 'Western Cape Public Hospital Feedback System',
+    description:
+      'A production-ready healthcare patient feedback platform built for the Western Cape Department of Health, featuring real-time AI sentiment analysis, hospital KPI dashboards, and automated PDF reporting.',
+    tags: ['Next.js 14', 'TypeScript', 'Supabase', 'PostgreSQL', 'Groq AI', 'Recharts', 'jsPDF'],
+    category: 'Healthcare IT / Web App',
+    platform: 'Web',
+    accent: '#0284C7',
+    github: 'https://github.com/kavierjogie/wc-hospital-feedback',
+    demo: 'https://wc-hospital-feedback.vercel.app/',
+    featured: true,
+    image: '/projects/wc-hospital-feedback.png',
+    details: {
+      overview: 'Developed for public healthcare administration to collect patient feedback, run automated AI sentiment analysis and key issue extraction, track facility KPIs, and generate POPIA-compliant monthly reports.',
+      architecture: 'Built with Next.js 14 App Router, TypeScript, and Supabase PostgreSQL with strict Row Level Security (RLS). Integrates Groq SDK for real-time sentiment analysis, Recharts for analytics, jsPDF for report generation, and Vercel Cron for automated background processing.',
+      challenges: 'Designing robust database RLS security policies preventing recursion loops, and creating graceful offline fallback queues so patient feedback is reliably captured even during AI provider downtime.',
     }
   },
 
@@ -76,6 +97,7 @@ export const PROJECTS = [
     accent: '#16A34A',
     github: 'https://github.com/kavierjogie/smart-pantry',
     demo: 'https://smart-pantry-kohl.vercel.app/',
+    featured: true,
     image: '/projects/smart-pantry.jpg',
     details: {
       overview: 'Helps households cut food waste and plan meals around what they already own. Users track pantry items with quantities, expiry dates, and low-stock thresholds, then get recipes ranked by how many ingredients they already have and can add missing ingredients to a shopping list in one click. An AI assistant gives meal ideas, substitutions, and budget tips grounded in the user\'s pantry, dietary preferences, and allergies. A dashboard and insights view chart stock health and expiring items, and a cookbook browser rounds it out.',
@@ -115,7 +137,6 @@ export const PROJECTS = [
     accent: '#7C3AED',
     github: 'https://github.com/kavierjogie/intelligent-aid-desk',
     demo: 'https://kavier-jogie-ai-productivity-assistant.lovable.app',
-    featured: true,
     image: '/projects/ai-productivity-assistant.png',
     details: {
       overview: 'An advanced productivity suite designed to act as a personal assistant, minimizing the friction of standard administrative tasks using tailored AI models.',
@@ -163,26 +184,6 @@ export const PROJECTS = [
   },
 
   {
-    id: 5,
-    title: 'Western Cape Public Hospital Feedback System',
-    description:
-      'A production-ready healthcare patient feedback platform built for the Western Cape Department of Health, featuring real-time AI sentiment analysis, hospital KPI dashboards, and automated PDF reporting.',
-    tags: ['Next.js 14', 'TypeScript', 'Supabase', 'PostgreSQL', 'Groq AI', 'Recharts', 'jsPDF'],
-    category: 'Healthcare IT / Web App',
-    platform: 'Web',
-    accent: '#0284C7',
-    github: 'https://github.com/kavierjogie/wc-hospital-feedback',
-    demo: 'https://wc-hospital-feedback.vercel.app/',
-    featured: true,
-    image: '/projects/wc-hospital-feedback.png',
-    details: {
-      overview: 'Developed for public healthcare administration to collect patient feedback, run automated AI sentiment analysis and key issue extraction, track facility KPIs, and generate POPIA-compliant monthly reports.',
-      architecture: 'Built with Next.js 14 App Router, TypeScript, and Supabase PostgreSQL with strict Row Level Security (RLS). Integrates Groq SDK for real-time sentiment analysis, Recharts for analytics, jsPDF for report generation, and Vercel Cron for automated background processing.',
-      challenges: 'Designing robust database RLS security policies preventing recursion loops, and creating graceful offline fallback queues so patient feedback is reliably captured even during AI provider downtime.',
-    }
-  },
-
-  {
     id: 6,
     title: 'AI Budget Planner',
     description:
@@ -193,7 +194,6 @@ export const PROJECTS = [
     accent: '#F59E0B',
     github: 'https://github.com/kavierjogie/ai-budget-planner',
     demo: 'https://ai-budget-planner-wine.vercel.app/',
-    featured: true,
     image: '/projects/ai-budget-planner.png',
     details: {
       overview: 'A full-stack financial companion designed for young adults to track income and expenses, receive automated AI insights on spending habits, converse with a financial chatbot assistant, and monitor savings goals.',

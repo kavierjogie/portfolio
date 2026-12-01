@@ -52,6 +52,9 @@ export default function ProjectsSection() {
   const [isClosing, setIsClosing] = useState(false);
   const [activeTab, setActiveTab] = useState<'overview' | 'architecture' | 'challenges'>('overview');
   const [videoSrc, setVideoSrc] = useState<string | null>(null);
+  const [showAll, setShowAll] = useState(false);
+  const hiddenCount = PROJECTS.filter((p) => !p.featured).length;
+  const visibleProjects = showAll ? PROJECTS : PROJECTS.filter((p) => p.featured);
 
   useEffect(() => {
     if (!videoSrc) return;
@@ -75,7 +78,7 @@ export default function ProjectsSection() {
       />
 
       <div className="grid md:grid-cols-2 gap-6">
-        {PROJECTS.map((project) => (
+        {visibleProjects.map((project) => (
           <motion.div
             key={project.id}
             layoutId={`card-container-${project.id}`}
@@ -196,6 +199,19 @@ export default function ProjectsSection() {
           </motion.div>
         ))}
       </div>
+
+      {hiddenCount > 0 && (
+        <div className="flex justify-center mt-8">
+          <button
+            type="button"
+            onClick={() => setShowAll((v) => !v)}
+            aria-expanded={showAll}
+            className="text-sm font-semibold text-accent-cyan border border-accent-cyan/30 hover:border-accent-cyan hover:bg-accent-cyan/10 rounded-lg py-2.5 px-5 transition-all duration-200"
+          >
+            {showAll ? 'Show fewer projects' : `View ${hiddenCount} more projects`}
+          </button>
+        </div>
+      )}
 
       {/* Shared Layout Detail Modal */}
       <AnimatePresence mode="wait">
