@@ -99,7 +99,7 @@ export const PROJECTS = [
     github: 'https://github.com/kavierjogie/smart-pantry',
     demo: 'https://smart-pantry-kohl.vercel.app/',
     featured: true,
-    image: '/projects/smart-pantry.jpg',
+    image: '/projects/smart-pantry.png',
     details: {
       overview: 'Helps households cut food waste and plan meals around what they already own. Users track pantry items with quantities, expiry dates, and low-stock thresholds, then get recipes ranked by how many ingredients they already have and can add missing ingredients to a shopping list in one click. An AI assistant gives meal ideas, substitutions, and budget tips grounded in the user\'s pantry, dietary preferences, and allergies. A dashboard and insights view chart stock health and expiring items, and a cookbook browser rounds it out.',
       architecture: 'Built with Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS, and Radix UI. Supabase provides authentication and PostgreSQL storage, with Row Level Security on every table and middleware-based route protection. Server-side API routes proxy TheMealDB for recipe search, Open Library for cookbooks, and Groq (gpt-oss-120b) for the chat assistant, so API keys stay on the server. Recharts powers the insights charts, and a cookie-flagged demo mode runs entirely on seeded localStorage data so visitors can try the app without signing up.',
