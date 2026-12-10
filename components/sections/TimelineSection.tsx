@@ -203,8 +203,8 @@ function TimelineColumn({ title, items, icon: ColumnIcon }: { title: string; ite
       </div>
 
       <div className="relative space-y-3 border-l border-accent-cyan/20 pb-2">
-        {items.map((item, index) => (
-          <TimelineItem key={item.id} item={item} defaultExpanded={title === 'Work Experience' && index === 0} />
+        {items.map((item) => (
+          <TimelineItem key={item.id} item={item} />
         ))}
       </div>
     </div>
